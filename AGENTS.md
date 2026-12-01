@@ -7,18 +7,19 @@ sus empresas están fuera de alcance. Es académico e independiente; no tiene
 relación con SERCOP ni con ninguna entidad.
 
 ## Estado actual
-Hito 1 entregado (8/11/2026). **Hitos 2 y 3 en curso**: H2 vence el sábado
-21/11/2026 y H3 el domingo 22/11/2026; sus tareas son los issues de los
-milestones H2 y H3 de GitHub (el de coordinación tiene el mapa y las decisiones;
-ver [ADR 0005](docs/adr/0005-hitos-2-y-3-power-bi.md)). El repositorio tiene
-documentación, esqueleto de carpetas y scripts auxiliares de reconocimiento en
-`scripts/`. El entorno se declara en
-`pyproject.toml` y `uv.lock` (Python 3.14, sin dependencias de ejecución;
-`ruff` y `pytest` como dependencias de desarrollo). Las pruebas de `tests/unit/`
-cubren los dos scripts de Python de `scripts/` con datos sintéticos, y el CI de
+Hito 1 entregado (8/11/2026), Hito 2 entregado (21/11/2026) e Hito 3
+entregado y presentado (22/11/2026). El siguiente es el Hito 4, todavía sin
+guía detallada. Los hitos 2 y 3 se hicieron en Power BI (ver
+[ADR 0005](docs/adr/0005-hitos-2-y-3-power-bi.md)): el repositorio guarda sus
+consultas M en `reports/powerbi/`, sus runbooks y evidencia en `docs/h2/` y
+`docs/h3/`, la semilla de entidades en `warehouse/seeds/` y un DDL de respaldo
+del esquema `dw` en `warehouse/ddl/`; los `.pbix` no se versionan. Los scripts
+auxiliares de `scripts/` usan solo biblioteca estándar. El entorno se declara
+en `pyproject.toml` y `uv.lock` (Python 3.14, sin dependencias de ejecución;
+`ruff` y `pytest` como dependencias de desarrollo). Las pruebas de
+`tests/unit/` cubren los scripts de Python con datos sintéticos, y el CI de
 GitHub Actions (`.github/workflows/ci.yml`) corre lint y pruebas en Linux y
-Windows en cada PR. No hay ETL del DW ni base de datos. Las descargas locales
-de reconocimiento no constituyen todavía la carga definitiva del periodo.
+Windows en cada PR. No hay ETL del DW ni base de datos con datos cargados.
 No afirmes ni documentes funcionalidad que no exista.
 
 ## Instrucciones vigentes

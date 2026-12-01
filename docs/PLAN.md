@@ -22,16 +22,16 @@
 ## Qué dice el profesor
 
 El proyecto se organiza en seis hitos, cada uno alimenta al siguiente. El
-**Hito 1** se revisó el 9 de noviembre de 2026; el **Hito 2** vence el sábado
-**21/11/2026** y el **Hito 3** el domingo **22/11/2026**, ambos a las **23:59**
-(fechas y hora del líder). Los hitos 4 a 6 no tienen guía
+**Hito 1** se revisó el 9 de noviembre de 2026; el **Hito 2** se entregó el
+sábado **21/11/2026** y el **Hito 3** el domingo **22/11/2026**, y su
+presentación ya se hizo en clase (según el líder). Los hitos 4 a 6 no tienen guía
 detallada ni fecha; las semanas de la guía son referencia.
 
 | Hito | Semana | Entregable | Estado |
 |---|---|---|---|
 | H1 | 5 | Perfil del sector + matriz de 3 preguntas (PDF, máx. 6 pp) | **Entregado** (8/11/2026) |
-| H2 | 6 | `.pbix` con fuentes conectadas + libro de Excel (Fuentes, Diccionario, Calidad, Cobertura) | **En curso**, vence el sábado 21/11/2026 |
-| H3 | 8 | `.pbix` con el modelo dimensional + documento de diseño PDF (máx. 8 pp) + diapositivas PDF; exposición de 10 min | **En curso**, vence el domingo 22/11/2026 |
+| H2 | 6 | `.pbix` con fuentes conectadas + libro de Excel (Fuentes, Diccionario, Calidad, Cobertura) | **Entregado** (21/11/2026) |
+| H3 | 8 | `.pbix` con el modelo dimensional + documento de diseño PDF (máx. 8 pp) + diapositivas PDF; exposición de 10 min | **Entregado** (22/11/2026) y presentado |
 | H4 | 11 | ETL de un solo comando, carga inicial e incremental, SCD 2, reconciliación | Sin guía detallada ni fecha |
 | H5 | 13 | OLAP, tablero en Power BI, modelo analítico en Python | Sin guía detallada ni fecha |
 | H6 | 16 | Entrega final y defensa | Sin guía detallada ni fecha |
