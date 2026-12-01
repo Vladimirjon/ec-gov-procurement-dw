@@ -95,7 +95,7 @@ script cambia sin un resumen nuevo en `docs/sources/` que registre su hash.
 - **Tareas:** issues de los milestones H2 y H3 de GitHub; el issue de
   coordinación tiene el mapa, las decisiones D1 a D8 y el plan de recorte. Cada
   issue es el encargo completo para un agente. Decisiones en
-  [ADR 0005](docs/adr/0005-hitos-2-y-3-power-bi.md) (propuesto).
+  [ADR 0005](docs/adr/0005-hitos-2-y-3-power-bi.md) (aceptado el 01/12/2026).
 - **Guías:** `Instrucciones_Curso/_md/Hito2.md` y `Hito3.md` (locales; no
   existen en los worktrees: el encargo da la ruta absoluta de la carpeta
   principal). Requisitos H2-n y H3-n con su issue en
@@ -131,8 +131,7 @@ script cambia sin un resumen nuevo en `docs/sources/` que registre su hash.
   nombres finales comunicados por el líder:** `H3MD-BravoFreireGuajanPasquelTorres.pbix`
   (no versionado, solo aula), `H3BravoFreireGuajanPasquelTorres.pdf` (diseño y
   bitácora) y `H3PresentacionBravoFreireGuajanPasquelTorres.pptx`. Entregado el
-  22/11/2026 según el líder; vencía a las 23:59. La subida al aula virtual la
-  confirma el líder. Fecha en portada:
+  22/11/2026 y presentado en clase, según el líder. Fecha en portada:
   21/11/26 (H2) y 22/11/26 (H3). H3: documento de máximo 8 páginas sin anexos;
   presentación de 10 min + 5, todos exponen.
 - **Datos ya medidos (H1, nacionales, sin filtrar por sector):** 190.619

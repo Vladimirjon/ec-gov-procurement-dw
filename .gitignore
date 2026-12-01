@@ -27,6 +27,14 @@ ENV/
 *.pbix
 *.pbit
 
+# Archivos de bloqueo que Office crea mientras un documento está abierto.
+~$*
+
+# --- Material de ensayo de las exposiciones --------------------------------
+# Guiones y guías usados para preparar la exposición; quedan solo en local.
+/docs/h3/guion-presentacion.md
+/docs/h3/guia-completa-exposicion-hito1-a-hito3.*
+
 # --- Secretos y configuración local --------------------------------------
 .env
 .env.*

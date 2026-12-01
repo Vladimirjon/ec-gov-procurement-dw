@@ -1,6 +1,6 @@
 # Diapositivas del Hito 3
 
-Portada y una diapositiva por integrante. El guion está en `guion-presentacion.md`.
+Portada y una diapositiva por integrante.
 
 1. **Trazabilidad de la contratación pública** (Francis Bravo).
 2. **El Estado publica cada compra, pero no dice cuánto gasta el gobierno central** (Francis Bravo).

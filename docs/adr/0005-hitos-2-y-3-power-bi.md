@@ -1,6 +1,7 @@
 # ADR 0005: Hitos 2 y 3 en Power BI, convención de nombres y un hecho
 
-- **Estado:** Propuesto (lo acepta o corrige el líder)
+- **Estado:** Aceptado por el líder el 2026-12-01, tras entregar los hitos 2
+  y 3 (ver [Actualizaciones](#actualizaciones))
 - **Fecha:** 2026-11-20
 - **Decide:** líder del equipo
 - **Referencias:** guía del Hito 2 y guía del Hito 3 del profesor; guía general
@@ -89,3 +90,23 @@ insumo del hito siguiente.
   funcionamiento lo confirma quien abre el archivo en Desktop.
 - Si el profesor exige el DDL en PostgreSQL en el Hito 3 (guía general), el
   issue opcional de DDL de respaldo lo cubre sin cambiar este ADR.
+
+## Actualizaciones
+
+- **2026-12-01 (decide el líder).** El ADR pasa a Aceptado. Los hitos 2 y 3
+  se entregaron siguiéndolo, y cada punto se comprobó contra el repositorio:
+  las consultas M de `reports/powerbi/h2/` y `h3/` (puntos 1 y 5); los nombres
+  `Fact…`/`Dim…` del modelo y `fact_contract_process`, `dim_date`,
+  `dim_entity` y `dim_method` en `warehouse/ddl/001_dw_schema.sql` (punto 2);
+  `FactContratacion.pq`, que solo guarda claves, `ocid` y medidas aditivas
+  (puntos 3 y 6); ningún `.pbix` versionado (punto 4). Se cierran los dos
+  puntos que quedaron abiertos:
+  - **Punto 7, segunda fuente:** la fuente integrable es el catálogo de
+    instituciones del MDEP (fuente F6 de `docs/h2/fuentes.csv`, consulta
+    `Entidades_MDEP.pq`, foto `catalogo_mdep_20260831` en
+    `scripts/build_entity_seed.py` y la semilla de `warehouse/seeds/`), según
+    el issue #61, cerrado con el PR #80. El directorio `gob.ec` (fuente F7) queda
+    como contraste nominal, sin licencia explícita.
+  - **Punto 8, fecha de negocio:** la fecha del release (`releases.date`),
+    con ventana de 2021-01 a 2025-12. Es la decisión D-4 del líder
+    (21/11/2026), registrada en `docs/h3/diseno-dimensional.md`, sección 9.1.
